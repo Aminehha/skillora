@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img" aria-labelledby="t">
+<title id="t">Skillora: pick a line, learn stop by stop</title>
+<style>
+text{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;fill:#141b34}
+.t{fill:none;stroke-width:11;stroke-linecap:round;stroke-linejoin:round}
+.f{opacity:0;animation:fill 8s linear infinite}
+.r{animation:ride 8s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes fill{0%{opacity:0}3%,82%{opacity:1}88%,100%{opacity:0}}
+@keyframes ride{0%{transform:translateX(0)}62%,84%{transform:translateX(460px)}84.1%,100%{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.f,.r{animation:none}}
+</style>
+<rect width="1000" height="240" rx="14" fill="#f4f6fb"/>
+<text x="48" y="120" font-size="66" font-weight="800" letter-spacing="-1.5">Skillora</text>
+<text x="51" y="162" font-size="23" fill="#46506f">Pick a line. Learn stop by stop.</text>
+<path class="t" d="M470 70H590L650 150L710 70H830" stroke="#1769e0"/>
+<path class="t" d="M520 206H770L830 150L910 74H940" stroke="#d6336c"/>
+<path class="t" d="M470 150H930" stroke="#f0a500"/>
+<g fill="#fff" stroke="#141b34" stroke-width="4"><circle cx="470" cy="70" r="9"/><circle cx="565" cy="70" r="9"/><rect x="819" y="59" width="22" height="22" rx="4"/><circle cx="520" cy="206" r="9"/><circle cx="640" cy="206" r="9"/><circle cx="752" cy="206" r="9"/><rect x="929" y="63" width="22" height="22" rx="4"/><rect x="919" y="139" width="22" height="22" rx="4"/></g>
+<circle cx="470" cy="150" r="9" fill="#fff" stroke="#141b34" stroke-width="4"/><circle class="f" style="animation-delay:0.0s" cx="470" cy="150" r="9" fill="#141b34"/><circle cx="560" cy="150" r="9" fill="#fff" stroke="#141b34" stroke-width="4"/><circle class="f" style="animation-delay:1.0s" cx="560" cy="150" r="9" fill="#141b34"/><circle cx="650" cy="150" r="9" fill="#fff" stroke="#141b34" stroke-width="4"/><circle class="f" style="animation-delay:2.0s" cx="650" cy="150" r="9" fill="#141b34"/><circle cx="740" cy="150" r="9" fill="#fff" stroke="#141b34" stroke-width="4"/><circle class="f" style="animation-delay:3.0s" cx="740" cy="150" r="9" fill="#141b34"/><circle cx="830" cy="150" r="9" fill="#fff" stroke="#141b34" stroke-width="4"/><circle class="f" style="animation-delay:4.0s" cx="830" cy="150" r="9" fill="#141b34"/>
+<g class="r"><circle cx="470" cy="150" r="16" fill="#fff" stroke="#141b34" stroke-width="5"/><circle cx="470" cy="150" r="6" fill="#141b34"/></g>
+</svg>

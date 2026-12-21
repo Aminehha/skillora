@@ -1,0 +1,26 @@
+name: Get Skillora
+description: Ask for this design or the full version. English, français, العربية.
+title: "Request: "
+labels: [request]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can read this form.** Leave out phone numbers, addresses and passwords.
+        **Ce formulaire est public.** N'y mettez ni téléphone, ni adresse, ni mot de passe.
+        **يمكن للجميع قراءة هذا النموذج.** لا تكتب رقم هاتفك أو عنوانك أو كلمة السر.
+  - type: dropdown
+    id: want
+    attributes:
+      label: What do you want? / Que voulez-vous ? / ماذا تريد؟
+      options:
+        - The full version / La version complète / النسخة الكاملة
+        - Only the design / Le design seulement / التصميم فقط
+        - A question or a mistake in a lesson / Une question ou une erreur / سؤال أو خطأ في درس
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes:
+      label: Tell me more / Dites-m'en plus / أخبرني المزيد
+      placeholder: Who will learn with it, and which courses do you need?
+    validations: { required: true }
