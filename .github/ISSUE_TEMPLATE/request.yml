@@ -1,5 +1,5 @@
-name: Get Skillora
-description: Ask for this design or the full version. English, français, العربية.
+name: Skillora for your school
+description: Ask for your own Skillora, or report a mistake. English, français, العربية.
 title: "Request: "
 labels: [request]
 body:
@@ -14,7 +14,7 @@ body:
     attributes:
       label: What do you want? / Que voulez-vous ? / ماذا تريد؟
       options:
-        - The full version / La version complète / النسخة الكاملة
+        - My own Skillora / Mon propre Skillora / نسخة خاصة بي
         - Only the design / Le design seulement / التصميم فقط
         - A question or a mistake in a lesson / Une question ou une erreur / سؤال أو خطأ في درس
     validations: { required: true }
