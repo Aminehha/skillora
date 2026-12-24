@@ -14,41 +14,47 @@
 </p>
 
 <p align="center">
-  <img src="images/demo.gif" alt="A new visitor opens the first lesson, follows the tips, fixes the code and sees the first dot fill in" width="100%">
+  <img src="images/demo.gif" alt="A visitor writes a web page, a Python program and terminal commands, and sees the dots fill in on the map" width="100%">
 </p>
 
 ## The idea
 
 Most course sites are a wall of cards. It's hard to see where to start, or how one course leads to another.
 
-Skillora draws the courses as a metro map. A line is a course, a dot is a lesson, and the square at the end is a project. You see where you are, what comes next and where two subjects meet. JavaScript crosses Web pages at **Clicks**, and Algorithms at **Sorting**. Pass a shared stop once and it counts on both lines.
+Skillora draws the courses as a metro map. A line is a course, a dot is a lesson, and the square at the end is a project. You see where you are, what comes next and where two subjects meet. Style leaves Web pages at **Colours**, Git leaves the command line at **Write**, and Algorithms meets JavaScript at **Sorting**. Pass a shared stop once and it counts on both lines.
 
 ## What it does
 
 | | |
 |---|---|
-| **Lessons you run** | Read a short explanation, change the code, press Run. The page checks your answer and tells you what is missing. |
-| **Three courses** | Web pages, JavaScript and Algorithms: 14 lessons and 3 final projects. |
-| **Projects** | Every line ends with something you build, with a task list and an editor. You can add your own ideas too. |
+| **Lessons you run** | Read a short explanation, type the code yourself, press Run. The page checks your answer and tells you what is missing. |
+| **94 lessons on 11 lines** | Web pages, Style, JavaScript, In the browser, Internet, Algorithms, Python, Databases, Command line, Git and Security. Each line ends with a project. |
+| **Real Python and SQL** | Both run in your browser. Nothing to install. |
+| **A terminal to practise in** | Folders, files, pipes, permissions and Git, with branches, conflicts and a colleague who pushes first. |
+| **Six whole websites** | From a café page to a trip through space. You get the picture and write the code, part by part, with a hint and an answer when you are stuck. |
+| **Quizzes** | Three questions after each lesson and an exam for each line. What you got wrong comes back two days later. |
+| **Paths** | Front end, Back end, Python and data, Tools and safety, or Algorithms: every step in the right order. |
+| **Look something up** | Search every lesson, or open the cheat sheet of a line. |
+| **Three languages** | English, French and Arabic, right to left included. |
 | **Accounts** | Free. Your progress is saved online, so you can go on from any device. |
 | **Friends** | Add a friend with a code and see each other on the map. |
 | **Notes and files** | Write a note during a lesson and find it later, next to its stop. |
-| **Light and dark** | Both are designed and checked for contrast. On a phone, the map becomes three lines you scroll down. |
+| **Light and dark** | Both are designed and checked for contrast. On a phone, the map becomes lines you scroll down. |
 
 ## Screens
 
 <table>
   <tr>
-    <td width="50%"><img src="images/home.png" alt="First page with a short explanation and three steps"><br><b>First visit</b>: what it is and how it works</td>
-    <td width="50%"><img src="images/lesson.png" alt="The Loops lesson with code and its result"><br><b>Lesson</b>: read, change, run</td>
+    <td width="50%"><img src="images/map.png" alt="The course map with coloured lines and the next lesson on top"><br><b>The map</b>: your next lesson on top</td>
+    <td width="50%"><img src="images/python.png" alt="A Python lesson about dictionaries with its result"><br><b>Python</b>: type it, run it</td>
   </tr>
   <tr>
-    <td><img src="images/project.png" alt="A project with tasks, code and a preview"><br><b>Project</b>: tasks beside the code</td>
+    <td><img src="images/database.png" alt="A database lesson with a table as the answer"><br><b>Databases</b>: ask with SQL, get a table</td>
+    <td><img src="images/terminal.png" alt="A merge conflict in the practice terminal, in dark colours"><br><b>Git</b>: solve a real conflict</td>
+  </tr>
+  <tr>
+    <td><img src="images/challenge.png" alt="The Sahara Trails website challenge with its picture and parts"><br><b>Websites</b>: build it from the picture</td>
     <td><img src="images/friends.png" alt="Friends shown at their stops on the map"><br><b>Friends</b>: who is where</td>
-  </tr>
-  <tr>
-    <td><img src="images/dark.png" alt="The course map in dark colours, with the next lesson on top"><br><b>Coming back</b>: your next lesson, in light or dark</td>
-    <td align="center"><img src="images/phone.png" alt="The map as a vertical line on a phone" width="46%"><br><b>Phone</b>: scroll down the line</td>
   </tr>
 </table>
 
@@ -63,7 +69,8 @@ flowchart LR
   Server --> Db["Turso<br/>SQLite online"]
 ```
 
-- **Learners' code is locked in.** It runs in a sandboxed frame that cannot reach Skillora, its storage, its cookies or the network. An endless loop is stopped after two seconds.
+- **Learners' code is locked in.** It runs in a sandboxed frame that cannot reach Skillora, its storage, its cookies or the network. An endless loop is stopped after a few seconds.
+- **Python and SQL are the real thing.** [Pyodide](https://github.com/pyodide/pyodide) and [sql.js](https://github.com/sql-js/sql.js) run in the same locked frame, and the browser keeps them after the first visit.
 - **Every lesson is tested.** A real Chrome tries each one twice: the starting code must get helpful feedback, and the solution must pass.
 - **Accounts are protected.** Passwords are hashed with scrypt, sessions use safe cookies, and requests are checked and limited. Tests try to read, change and delete another person's things.
 - **The whole journey is tested.** A guest signs up, switches device, adds a friend, forgets the password and deletes the account.
