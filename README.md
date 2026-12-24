@@ -32,6 +32,7 @@ Skillora draws the courses as a metro map. A line is a course, a dot is a lesson
 | **Real Python and SQL** | Both run in your browser. Nothing to install. |
 | **A terminal to practise in** | Folders, files, pipes, permissions and Git, with branches, conflicts and a colleague who pushes first. |
 | **Six whole websites** | From a café page to a trip through space. You get the picture and write the code, part by part, with a hint and an answer when you are stuck. |
+| **Short problems** | 15 of them, from turning a word around to finding the way out of a maze. Solve them in JavaScript or in Python. |
 | **Quizzes** | Three questions after each lesson and an exam for each line. What you got wrong comes back two days later. |
 | **Paths** | Front end, Back end, Python and data, Tools and safety, or Algorithms: every step in the right order. |
 | **Look something up** | Search every lesson, or open the cheat sheet of a line. |
