@@ -21,21 +21,22 @@
 
 Most course sites are a wall of cards. It's hard to see where to start, or how one course leads to another.
 
-Skillora draws the courses as a metro map. A line is a course, a dot is a lesson, and the square at the end is a project. You see where you are, what comes next and where two subjects meet. Style leaves HTML at **Colours**, Git leaves the command line at **Write**, and Algorithms meets JavaScript at **Sorting**. Pass a shared stop once and it counts on both lines.
+Skillora draws the courses as a metro map. A line is a course, a dot is a lesson, and the square at the end is a project. You see where you are, what comes next and where two subjects meet. Style leaves HTML at **Colours**, and Git leaves the command line at **Write**. Pass a shared stop once and it counts on both lines.
 
 ## What it does
 
 | | |
 |---|---|
 | **Lessons you run** | Read a short explanation, type the code yourself, press Run. The page checks your answer and tells you what is missing. |
-| **174 lessons on 17 lines** | Three lines of HTML, Style, JavaScript, In the browser, Internet, Algorithms, Python, Servers, four lines of MySQL, Command line, Git and Security. Each line ends with a project. |
-| **HTML, complete** | 36 lessons with three steps each: copy it, change it, do it alone. Then a challenge. Every lesson has a drawing and shows what the example looks like. |
+| **314 lessons on 31 lines** | HTML 36, CSS 40, JavaScript and the browser 50, Algorithms 19, Python 47, Command line 22, Git 19, Security 7, Back end 27, MySQL 49. Each line ends with a project. |
+| **Four steps in every lesson** | Copy it, change it, do it alone, then a challenge: 1,256 exercises. Every lesson has a drawing and an example. |
 | **Real Python and SQL** | Both run in your browser. Nothing to install. |
 | **Watch it run** | See a Python, JavaScript or MySQL program go line by line, with every value and table next to it. |
-| **MySQL from zero** | 48 lessons: from "what is a database?" to joins, transactions, users and triggers. |
-| **A real back end** | Write servers with Flask, send them requests, and connect them to a database with sign-in and tests. |
-| **A terminal to practise in** | Folders, files, pipes, permissions and Git, with branches, conflicts and a colleague who pushes first. |
-| **Six whole websites** | From a café page to a trip through space. You get the picture and write the code, part by part, with a hint and an answer when you are stuck. |
+| **MySQL from zero** | From "what is a database?" to joins, transactions, users and triggers. Every exercise is compared with a real MySQL server. |
+| **A real back end** | Write servers with Flask, send them requests, and connect them to a database, with sign-in, roles, uploads, tests and Docker. |
+| **A computer to practise on** | A terminal with files, pipes, permissions, scripts, services and SSH. Git has branches, conflicts, pull requests and a colleague who pushes first. |
+| **Six whole websites** | From a café page to a trip through space. You get the picture and write the code, part by part. |
+| **Ten big jobs** | A shop database that restocks itself, servers in Python, scripts, a website that is down at 3 in the morning, and security tests on your own practice shop. A hint is always there, and the answer after your first try. |
 | **Short problems** | 15 of them, from turning a word around to finding the way out of a maze. Solve them in JavaScript or in Python. |
 | **Quizzes** | Three questions after each lesson and an exam for each line. What you got wrong comes back two days later. |
 | **Paths** | Front end, Back end, Full stack, Python and data, MySQL, Tools and safety, or Algorithms: every step in the right order. |
@@ -54,14 +55,15 @@ Skillora draws the courses as a metro map. A line is a course, a dot is a lesson
     <td width="50%"><img src="images/python.png" alt="A Python lesson about dictionaries with its result"><br><b>Python</b>: type it, run it</td>
   </tr>
   <tr>
-    <td><img src="images/database.png" alt="A database lesson with a table as the answer"><br><b>Databases</b>: ask with SQL, get a table</td>
+    <td><img src="images/database.png" alt="A MySQL lesson about joins with a table as the answer"><br><b>Databases</b>: ask with SQL, get a table</td>
     <td><img src="images/terminal.png" alt="A merge conflict in the practice terminal, in dark colours"><br><b>Git</b>: solve a real conflict</td>
   </tr>
   <tr>
-    <td colspan="2"><img src="images/html.png" alt="An HTML lesson about table headings, with a drawing, three steps and the finished table"><br><b>A lesson</b>: a drawing, three steps and a challenge</td>
+    <td><img src="images/html.png" alt="An HTML lesson about table headings, with a drawing, three steps and the finished table"><br><b>A lesson</b>: a drawing, three steps and a challenge</td>
+    <td><img src="images/job.png" alt="A job in the terminal: the website is down because the disk is full"><br><b>A big job</b>: rescue a server at 3 in the morning</td>
   </tr>
   <tr>
-    <td><img src="images/challenge.png" alt="The Sahara Trails website challenge with its picture and parts"><br><b>Websites</b>: build it from the picture</td>
+    <td><img src="images/challenge.png" alt="The Sahara Trails website challenge with its picture and parts"><br><b>Challenges</b>: build it from the picture</td>
     <td><img src="images/friends.png" alt="Friends shown at their stops on the map"><br><b>Friends</b>: who is where</td>
   </tr>
 </table>
