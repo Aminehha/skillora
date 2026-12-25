@@ -21,14 +21,15 @@
 
 Most course sites are a wall of cards. It's hard to see where to start, or how one course leads to another.
 
-Skillora draws the courses as a metro map. A line is a course, a dot is a lesson, and the square at the end is a project. You see where you are, what comes next and where two subjects meet. Style leaves Web pages at **Colours**, Git leaves the command line at **Write**, and Algorithms meets JavaScript at **Sorting**. Pass a shared stop once and it counts on both lines.
+Skillora draws the courses as a metro map. A line is a course, a dot is a lesson, and the square at the end is a project. You see where you are, what comes next and where two subjects meet. Style leaves HTML at **Colours**, Git leaves the command line at **Write**, and Algorithms meets JavaScript at **Sorting**. Pass a shared stop once and it counts on both lines.
 
 ## What it does
 
 | | |
 |---|---|
 | **Lessons you run** | Read a short explanation, type the code yourself, press Run. The page checks your answer and tells you what is missing. |
-| **145 lessons on 15 lines** | Web pages, Style, JavaScript, In the browser, Internet, Algorithms, Python, Servers, four lines of MySQL, Command line, Git and Security. Each line ends with a project. |
+| **174 lessons on 17 lines** | Three lines of HTML, Style, JavaScript, In the browser, Internet, Algorithms, Python, Servers, four lines of MySQL, Command line, Git and Security. Each line ends with a project. |
+| **HTML, complete** | 36 lessons with three steps each: copy it, change it, do it alone. Then a challenge. Every lesson has a drawing and shows what the example looks like. |
 | **Real Python and SQL** | Both run in your browser. Nothing to install. |
 | **Watch it run** | See a Python, JavaScript or MySQL program go line by line, with every value and table next to it. |
 | **MySQL from zero** | 48 lessons: from "what is a database?" to joins, transactions, users and triggers. |
@@ -55,6 +56,9 @@ Skillora draws the courses as a metro map. A line is a course, a dot is a lesson
   <tr>
     <td><img src="images/database.png" alt="A database lesson with a table as the answer"><br><b>Databases</b>: ask with SQL, get a table</td>
     <td><img src="images/terminal.png" alt="A merge conflict in the practice terminal, in dark colours"><br><b>Git</b>: solve a real conflict</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="images/html.png" alt="An HTML lesson about table headings, with a drawing, three steps and the finished table"><br><b>A lesson</b>: a drawing, three steps and a challenge</td>
   </tr>
   <tr>
     <td><img src="images/challenge.png" alt="The Sahara Trails website challenge with its picture and parts"><br><b>Websites</b>: build it from the picture</td>
