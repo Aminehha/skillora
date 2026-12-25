@@ -28,13 +28,16 @@ Skillora draws the courses as a metro map. A line is a course, a dot is a lesson
 | | |
 |---|---|
 | **Lessons you run** | Read a short explanation, type the code yourself, press Run. The page checks your answer and tells you what is missing. |
-| **94 lessons on 11 lines** | Web pages, Style, JavaScript, In the browser, Internet, Algorithms, Python, Databases, Command line, Git and Security. Each line ends with a project. |
+| **145 lessons on 15 lines** | Web pages, Style, JavaScript, In the browser, Internet, Algorithms, Python, Servers, four lines of MySQL, Command line, Git and Security. Each line ends with a project. |
 | **Real Python and SQL** | Both run in your browser. Nothing to install. |
+| **Watch it run** | See a Python, JavaScript or MySQL program go line by line, with every value and table next to it. |
+| **MySQL from zero** | 48 lessons: from "what is a database?" to joins, transactions, users and triggers. |
+| **A real back end** | Write servers with Flask, send them requests, and connect them to a database with sign-in and tests. |
 | **A terminal to practise in** | Folders, files, pipes, permissions and Git, with branches, conflicts and a colleague who pushes first. |
 | **Six whole websites** | From a café page to a trip through space. You get the picture and write the code, part by part, with a hint and an answer when you are stuck. |
 | **Short problems** | 15 of them, from turning a word around to finding the way out of a maze. Solve them in JavaScript or in Python. |
 | **Quizzes** | Three questions after each lesson and an exam for each line. What you got wrong comes back two days later. |
-| **Paths** | Front end, Back end, Python and data, Tools and safety, or Algorithms: every step in the right order. |
+| **Paths** | Front end, Back end, Full stack, Python and data, MySQL, Tools and safety, or Algorithms: every step in the right order. |
 | **Look something up** | Search every lesson, or open the cheat sheet of a line. |
 | **Three languages** | English, French and Arabic, right to left included. |
 | **Accounts** | Free. Your progress is saved online, so you can go on from any device. |
