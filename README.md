@@ -28,8 +28,8 @@ Skillora draws the courses as a metro map. A line is a course, a dot is a lesson
 | | |
 |---|---|
 | **Lessons you run** | Read a short explanation, type the code yourself, press Run. The page checks your answer and tells you what is missing. |
-| **314 lessons on 31 lines** | HTML 36, CSS 40, JavaScript and the browser 50, Algorithms 19, Python 47, Command line 22, Git 19, Security 7, Back end 27, MySQL 49. Each line ends with a project. |
-| **Four steps in every lesson** | Copy it, change it, do it alone, then a challenge: 1,256 exercises. Every lesson has a drawing and an example. |
+| **334 lessons on 33 lines** | HTML 45, CSS 51, JavaScript and the browser 50, Algorithms 19, Python 47, Command line 22, Git 19, Security 7, Back end 27, MySQL 49. Each line ends with a project. |
+| **Four steps in every lesson** | Copy it, change it, do it alone, then a challenge: 1,336 exercises. Every lesson has a drawing and an example. |
 | **Real Python and SQL** | Both run in your browser. Nothing to install. |
 | **Watch it run** | See a Python, JavaScript or MySQL program go line by line, with every value and table next to it. |
 | **MySQL from zero** | From "what is a database?" to joins, transactions, users and triggers. Every exercise is compared with a real MySQL server. |
