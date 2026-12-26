@@ -28,15 +28,15 @@ Skillora draws the courses as a metro map. A line is a course, a dot is a lesson
 | | |
 |---|---|
 | **Lessons you run** | Read a short explanation, type the code yourself, press Run. The page checks your answer and tells you what is missing. |
-| **448 lessons on 43 lines** | HTML 48, CSS 52, JavaScript and the browser 77, Algorithms 19, Python 75, Command line 33, Git 30, Security 30, Back end 27, MySQL 59. Each line ends with a project. |
-| **Four steps in every lesson** | Copy it, change it, do it alone, then a challenge: 1,792 exercises. Every lesson has a drawing and an example. |
+| **465 lessons on 44 lines** | HTML 48, CSS 52, JavaScript and the browser 77, Algorithms 19, Python 75, Command line 33, Git 30, Security 47, Back end 27, MySQL 59. Each line ends with a project. |
+| **Four steps in every lesson** | Copy it, change it, do it alone, then a challenge: 1,860 exercises. Every lesson has a drawing and an example. |
 | **Real Python and SQL** | Both run in your browser, numpy and pandas included. Nothing to install. |
 | **Watch it run** | See a Python, JavaScript or MySQL program go line by line, with every value and table next to it. |
 | **MySQL from zero** | From "what is a database?" to joins, transactions, JSON and search. The exercises of the first four lines are compared with a real MySQL server. |
 | **A real back end** | Write servers with Flask, send them requests, and connect them to a database, with sign-in, roles, uploads, tests and Docker. |
-| **A computer to practise on** | A terminal with files, pipes, permissions, scripts, services, logs, a firewall and SSH. Git has branches, conflicts, pull requests, a colleague who pushes first, and ways to bring lost work back. |
+| **A computer to practise on** | A terminal with files, pipes, permissions, scripts, services, logs, a firewall and SSH, and a small network with Wi-Fi, a VPN and tools such as nmap and tcpdump. Git has branches, conflicts, pull requests, a colleague who pushes first, and ways to bring lost work back. |
 | **Six whole websites** | From a café page to a trip through space. You get the picture and write the code, part by part. |
-| **Ten big jobs** | A shop database that restocks itself, servers in Python, scripts, a website that is down at 3 in the morning, and security tests on your own practice shop. A hint is always there, and the answer after your first try. |
+| **Thirteen big jobs** | A shop database that restocks itself, servers in Python, scripts, a website that is down at 3 in the morning, security tests on your own practice shop, a hacking game with five hidden flags, and an office where somebody is already inside. A hint is always there, and the answer after your first try. |
 | **Short problems** | 15 of them, from turning a word around to finding the way out of a maze. Solve them in JavaScript or in Python. |
 | **Quizzes** | Three questions after each lesson and an exam for each line. What you got wrong comes back two days later. |
 | **Paths** | Front end, Back end, Full stack, Python and data, MySQL, Tools and safety, or Algorithms: every step in the right order. |
