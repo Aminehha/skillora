@@ -21,16 +21,16 @@
 
 Most course sites are a wall of cards. It's hard to see where to start, or how one course leads to another.
 
-Skillora draws the courses as a metro map. A line is a course, a dot is a lesson, and the square at the end is a project. You see where you are, what comes next and where two subjects meet. Style leaves HTML at **Colours**, and Git leaves the command line at **Write**. Pass a shared stop once and it counts on both lines.
+Skillora draws the courses as a metro map. A line is a course, a dot is a lesson, and the square at the end is a project. You see where you are, what comes next and where two subjects meet. Style leaves HTML at **Colours**, and Git leaves the command line at **Write**. Pass a shared stop once and it counts on both lines. On the Courses page each course is a ticket that shows how far you are.
 
 ## What it does
 
 | | |
 |---|---|
 | **Lessons you run** | Read a short explanation, type the code yourself, press Run. The page checks your answer and tells you what is missing. |
-| **412 lessons on 40 lines** | HTML 48, CSS 52, JavaScript and the browser 77, Algorithms 19, Python 62, Command line 33, Git 30, Security 7, Back end 27, MySQL 59. Each line ends with a project. |
-| **Four steps in every lesson** | Copy it, change it, do it alone, then a challenge: 1,648 exercises. Every lesson has a drawing and an example. |
-| **Real Python and SQL** | Both run in your browser. Nothing to install. |
+| **425 lessons on 41 lines** | HTML 48, CSS 52, JavaScript and the browser 77, Algorithms 19, Python 75, Command line 33, Git 30, Security 7, Back end 27, MySQL 59. Each line ends with a project. |
+| **Four steps in every lesson** | Copy it, change it, do it alone, then a challenge: 1,700 exercises. Every lesson has a drawing and an example. |
+| **Real Python and SQL** | Both run in your browser, numpy and pandas included. Nothing to install. |
 | **Watch it run** | See a Python, JavaScript or MySQL program go line by line, with every value and table next to it. |
 | **MySQL from zero** | From "what is a database?" to joins, transactions, JSON and search. The exercises of the first four lines are compared with a real MySQL server. |
 | **A real back end** | Write servers with Flask, send them requests, and connect them to a database, with sign-in, roles, uploads, tests and Docker. |
